@@ -1,25 +1,17 @@
-comandos para autenticar do linux para github
+# 🔐 Autenticação Git/GitHub no Linux
 
-git config --global user.name "coloque o seu nome"
+Para configurar a autenticação do Git no Linux, utilize os comandos abaixo, substituindo os dados conforme necessário.
 
-git config --global user.email "o seu email, só que sem as aspas(recomendado que coloque o mesmo email que usas no GitHUb)"
+## 🧩 Configuração Inicial do Git
 
+```bash
+git config --global user.name "Seu Nome"
+git config --global user.email seuemail@exemplo.com
 git config --global core.editor vim
-
 git config --global merge.tool vimdiff
-
 git config --global color.ui true
 
-enviar ou pega um repositorio
-git clone (clonar repositório)
-
-git pull (atualizar repositório)
-
-git add . (adicionar alterações)
-
-git commit -m "Atualização" (confirmar alterações)
-
-git push (enviar ao GitHub)
+git push (enviar ao github)
 
 Comandos | Função
 -- | --
