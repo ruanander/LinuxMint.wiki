@@ -1,10 +1,10 @@
-# 🔐 Autenticação Git/GitHub no Linux
+# Autenticação Git/GitHub no Linux
 
 Para configurar a autenticação do Git no Linux, utilize os comandos abaixo, substituindo os dados conforme necessário.
 
-## 🧩 Configuração Inicial do Git
+## Configuração Inicial do Git
 
-```bash
+bash
 git config --global user.name "Seu Nome"
 git config --global user.email seuemail@exemplo.com
 git config --global core.editor vim
@@ -25,7 +25,3 @@ sudo apt autoclean | limpa arquivos temporários
 sudo apt clean && sudo apt update | limpa cache e atualiza
 sudo reboot | reinicia o sistema
 poweroff | desliga o sistema
-
-<!--EndFragment-->
-</body>
-</html>
