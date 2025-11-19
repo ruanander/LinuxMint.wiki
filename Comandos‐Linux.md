@@ -4,9 +4,13 @@
 Esses comandos servem para configurar sua identidade no Git (necessário para enviar códigos ao GitHub):
 
 git config --global user.name "seu nome"
+
 git config --global user.email seuemail@gmail.com
+
 git config --global core.editor vim
+
 git config --global merge.tool vimdiff
+
 git config --global color.ui true
 
 
