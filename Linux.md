@@ -106,8 +106,6 @@ poweroff                          # desliga máquina
 
 ---
 
----
-
 # 📘 Guia Completo: Ubuntu 25.10, Manjaro 25.10, Winux/Wubuntu 11.25 e Instalação no VirtualBox
 
 ---
