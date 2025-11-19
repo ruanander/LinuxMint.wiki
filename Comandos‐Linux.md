@@ -14,7 +14,7 @@ git config --global merge.tool vimdiff
 git config --global color.ui true
 
 
-git push (enviar ao github)
+## git push (enviar ao github)
 
 Comandos | Função
 -- | --
