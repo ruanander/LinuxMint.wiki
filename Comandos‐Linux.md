@@ -1,9 +1,8 @@
-# 🐧 Autenticação GitHub no Linux (Git)
+# Autenticação GitHub no Linux (Git)
 
-## 📌 Configuração Inicial do Git
+## Configuração Inicial do Git
 Esses comandos servem para configurar sua identidade no Git (necessário para enviar códigos ao GitHub):
 
-```bash
 git config --global user.name "seu nome"
 git config --global user.email seuemail@gmail.com
 git config --global core.editor vim
