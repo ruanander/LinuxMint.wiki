@@ -104,3 +104,99 @@ sudo apt clean && sudo apt update # limpa cache e atualiza
 sudo reboot                       # reinicia sistema
 poweroff                          # desliga máquina
 
+---
+
+---
+
+# 📘 Guia Completo: Ubuntu 25.10, Manjaro 25.10, Winux/Wubuntu 11.25 e Instalação no VirtualBox
+
+---
+
+# 📑 SUMÁRIO
+1. Ubuntu Linux Desktop 25.10  
+   - O que é  
+   - Para que serve  
+   - Objetivo  
+
+2. Manjaro Linux Desktop 25.10  
+   - O que é  
+   - Para que serve  
+   - Objetivo  
+
+3. Instalação no VirtualBox  
+   - Instalação do Manjaro  
+   - Instalação do Ubuntu  
+   - Guest Additions  
+
+4. Wubuntu / Winux 11.25  
+   - O que é  
+   - Características  
+   - Controvérsias  
+   - Instalação  
+
+5. Softwares Importantes  
+   - Wine  
+   - PlayOnLinux  
+   - Steam Proton  
+
+---
+
+# 1. 🟧 Ubuntu Linux Desktop 25.10
+
+## 🐧 O que é
+Ubuntu 25.10 é uma distribuição GNU/Linux baseada no Debian.  
+Usa o ambiente gráfico **GNOME**, oferecendo estabilidade, segurança e facilidade de uso.
+
+## 🎯 Para que serve
+Ideal para:
+- Estudos e navegação  
+- Desenvolvimento e programação  
+- Produtividade  
+- Multimídia  
+- Uso profissional e doméstico  
+
+## 🎯 Objetivo
+Fornecer uma plataforma simples e estável para qualquer usuário, incentivando o uso de software livre.
+
+---
+
+# 2. 🟩 Manjaro Linux Desktop 25.10
+
+## 🖥️ O que é
+Manjaro 25.10 é baseado no **Arch Linux**, porém com instalação simples.  
+É uma distribuição *rolling release*, recebendo atualizações contínuas.
+
+Ambientes disponíveis:
+- XFCE  
+- KDE Plasma  
+- GNOME  
+
+## 🎯 Para que serve
+Perfeito para:
+- Uso diário  
+- Programação  
+- Jogos  
+- Estudos de TI  
+- Usuários que querem softwares sempre atualizados  
+
+## 🎯 Objetivo
+Trazer o poder do Arch, mas de forma acessível e estável.
+
+---
+
+# 3. 📀 Instalação no VirtualBox
+
+---
+
+# 🟩 Instalação do Manjaro Linux 25.10
+
+## 1. Baixar arquivos necessários
+- Instalar Oracle VirtualBox  
+- Baixar ISO oficial do Manjaro  
+
+## 2. Criar a Máquina Virtual
+**VirtualBox → Novo**
+
+**Configurações iniciais**
+
+### (1) Nome e Sistema
