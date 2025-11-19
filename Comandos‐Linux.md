@@ -28,3 +28,4 @@ sudo apt autoclean | limpa arquivos temporários
 sudo apt clean && sudo apt update | limpa cache e atualiza
 sudo reboot | reinicia o sistema
 poweroff | desliga o sistema
+sudo uname -a | ver a versão
